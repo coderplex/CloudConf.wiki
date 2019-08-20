@@ -1,6 +1,6 @@
 # CloudConf
 
-#### A Cluster of Indian Cloud Ecosystem 
+#### A Cluster of the Indian Cloud Ecosystem 
 
 ## Date
 Tentative : 9th - 10th November
